@@ -1,0 +1,5 @@
+Sandspiel by Max Bittker and contributors. https://github.com/MaxBittker/sandspiel
+Package manifest declares MIT OR Apache-2.0. GPU fluid code adapted by upstream from https://github.com/PavelDoGreat/WebGL-Fluid-Simulation .
+Local preview uses the sandspiel.club production release main.be626b932cbb6e71b622.js, game chunk 86.f9e2667f2667a099e149, vendor chunk 728.9f96bdc52b5e36a5d122 and simulation 354dd2ae780207d6d78d.
+Adaptations: local paths, embedded WASM, omitted website analytics/advertising scripts and disabled service worker/Sentry initialization. Includes upstream MIT license and bundled third-party notices. Desktop brush and fullscreen layout added for Wallpaper Engine.
+

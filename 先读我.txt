@@ -1,0 +1,18 @@
+Sandspiel 落沙实验室 · 本地整合包
+
+【浏览器试玩】
+先把整个 ZIP 解压。进入 Sandspiel 文件夹，用 Edge 或 Chrome 打开 index.html。按 F11 可切换全屏。沙盘可离线运行，无需安装 Rust、Node.js 或本地服务器。社区浏览和分享等在线功能不属于离线玩法。
+
+【怎么玩】
+先选 Wall，按住左键拖出一个碗，再选 Water，在碗上方按住左键倒水。Sand 是沙子，Empty 是橡皮，Wind 可以推动沙水。上方一排圆点可调笔刷大小。
+如果看到三角形播放键且沙水停住，点一下继续模拟。
+
+【用作 Windows 桌面壁纸】
+需要已安装 Wallpaper Engine。在 Steam 库中右键 Wallpaper Engine，选「管理 → 浏览本地文件」。把完整的 Sandspiel 文件夹复制到 projects\myprojects 下，确认目录结构是 projects\myprojects\Sandspiel\project.json。重新打开 Wallpaper Engine 的壁纸库，在「已安装」中选择「Sandspiel 落沙实验室 · 交互桌面」并应用。
+在桌面上，先选材料，再点右下角「移动绘制」。松开鼠标，在画布上移动即可绘制，可以避免按住左键时出现 Windows 的桌面框选。画好后点「停止移动绘制」。
+
+【原作】
+Sandspiel 由 Max Bittker 与贡献者开发，本包为非官方桌面适配。来源、作者和许可文件位于 Sandspiel 文件夹。封面取自沙盘示例。
+
+【场景预设】点右下角「场景预设」，再点场景名称即可替换当前沙盘。同一个预设可重复加载。
+

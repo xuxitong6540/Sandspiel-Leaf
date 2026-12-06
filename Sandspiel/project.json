@@ -1,0 +1,11 @@
+{
+  "title": "Sandspiel 落沙实验室 · 交互桌面",
+  "type": "web",
+  "file": "index.html",
+  "description": "把桌面变成可以玩的落沙沙盘。用沙堆出河岸，倒水、种植物，或用风吹动它们。右侧选择材料，点击右下角「移动绘制」，松开鼠标在画布上移动即可连续作画，再点一次停止。封面是用同一沙盘绘制的示例。原作 Sandspiel 由 Max Bittker 与贡献者开发，本作品为非官方 Wallpaper Engine 桌面适配。源码 https://github.com/MaxBittker/sandspiel",
+  "preview": "preview.png",
+  "tags": [
+    "Game"
+  ],
+  "contentrating": "Everyone"
+}
